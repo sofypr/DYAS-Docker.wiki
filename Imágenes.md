@@ -34,8 +34,11 @@ Las dependencias están con versión fija en `requirements.txt` (Flask, redis, g
 
 `docker build --check .` sin advertencias:
 
-📸 CAPTURA de `docker build --check .`
+<img width="1088" height="160" alt="image" src="https://github.com/user-attachments/assets/108d1f44-7478-4c65-afd5-6ff6c6c6d5d0" />
 
 Contenedor corriendo como usuario sin privilegios y en estado `healthy`:
 
-📸 CAPTURA de `docker ps` (healthy) y de `docker exec <id> id` (uid=999(app))
+<img width="1088" height="119" alt="image" src="https://github.com/user-attachments/assets/381bcfe0-b471-4e33-b36d-3c84256bbb5e" />
+
+<img width="546" height="71" alt="image" src="https://github.com/user-attachments/assets/6f9c9a9f-ca74-451f-afd1-d6cb0723dfd8" />
+
