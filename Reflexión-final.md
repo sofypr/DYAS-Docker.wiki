@@ -1,0 +1,5 @@
+Con este taller entendí la diferencia entre imagen y contenedor, y por qué importa el orden de las instrucciones del Dockerfile: poner las dependencias antes del código hace que las reconstrucciones sean mucho más rápidas gracias a la caché de capas. También aprendí que un contenedor no debe correr como root y que un `HEALTHCHECK` es lo que permite que Compose y Traefik sepan cuándo una aplicación está realmente lista.
+
+Docker Compose me permitió levantar la aplicación y Redis con un solo comando, y Traefik mostró cómo repartir la carga entre varias réplicas que comparten el mismo Redis. Publicar la imagen en Docker Hub y usar la de un compañero mostró que una imagen es un artefacto portable: funciona igual en cualquier máquina.
+
+Lo más difícil fue [ESCRIBE AQUÍ, por ejemplo: que Docker Desktop no arrancara, que el Dockerfile se guardara como .txt, o encontrar el usuario correcto de Docker Hub para hacer push]. Aplicar lo aprendido en CampusFix con un Dockerfile multi-stage reforzó la idea de que la imagen final solo debe llevar lo necesario para ejecutar la aplicación.
